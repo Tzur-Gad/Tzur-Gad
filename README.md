@@ -1,16 +1,29 @@
-## Hi there 👋
-
-<!--
-**Tzur-Gad/Tzur-Gad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Márcio Duarte — Tzur-Gad
+Construo produtos digitais, sistemas comerciais e projetos editoriais que transformam conhecimento em operação, vendas e impacto.
+Projetos principais
+QueroClientes
+Criação de presença digital e sistemas de aquisição para pequenos e médios negócios: sites, automação comercial, WhatsApp, Google e conversão.
+Conheça o QueroClientes
+ShuttleKit
+Plataforma SaaS para empresas de transfer receberem reservas diretas, operarem com a própria conta Stripe e reduzirem a dependência de intermediários.
+Conheça o ShuttleKit
+DORSHIM
+Projeto editorial e de investigação dedicado à herança hebraica, aos textos antigos, à história e à identidade de Yehoshua, com compromisso com fontes, contexto e análise crítica.
+Em desenvolvimento.
+Áreas de atuação
+Estratégia de produto e negócios digitais
+Sites, SaaS e automações
+Aquisição de clientes e processos comerciais
+Inteligência artificial aplicada à operação
+Pesquisa histórica e produção editorial
+Princípios de trabalho
+Clareza antes de complexidade
+Evidência antes de afirmação
+Sistemas simples, úteis e auditáveis
+Automação com supervisão humana
+Crescimento baseado em valor real
+Idiomas
+Português, espanhol e inglês.
+Contato
+Para projetos comerciais, utilize os canais oficiais do QueroClientes ou do ShuttleKit.
+Este perfil apresenta apenas projetos e materiais destinados ao público. Sistemas internos, dados de clientes e documentação operacional permanecem privados.
